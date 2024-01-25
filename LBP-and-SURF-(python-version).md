@@ -52,17 +52,18 @@ Options:
 ```
 $ git clone https://github.com/xaaaandao/piperaceae-features
 ```
+
 2. Open a project;
+
 ![ksnip_20240125-194929](https://github.com/xaaaandao/piperaceae-features/assets/15753311/5b9840c6-f121-498c-82ad-5c16a8a2ce56)
 
+3. Set the folder that contains the image and other arguments;
 
-3. Set the folder that contains the image and other arguments.
 ![ksnip_20240125-195736](https://github.com/xaaaandao/piperaceae-features/assets/15753311/a1e65e63-268d-43c5-9d55-0dac99cc6236)
 
 4. To run, press SHIFT+F10 (or run button).
+
 ![ksnip_20240125-200430](https://github.com/xaaaandao/piperaceae-features/assets/15753311/f3ccdd9c-ce2c-4ab9-b407-ed15ccff1efb)
-
-
 
 ## Output
 * This program will create a folder called lbp or surf (depending on user choice).
@@ -79,5 +80,5 @@ $ git clone https://github.com/xaaaandao/piperaceae-features
         * ```info_surf.csv```, ```info_levels.csv```, ```info_samples.csv```
 
     * ```info_levels.csv``` and ```info_samples.csv``` are files equal between three folders.
-	* It is created for each folder to facilitate the next step (identification).
-	* This [link]() contains the mean of each row.
+        * It is created for each folder to facilitate the next step (identification).
+        * This [link]() contains the mean of each row.
