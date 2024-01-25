@@ -21,7 +21,7 @@ $ make -j$(nproc) && sudo make install
 Source: https://stackoverflow.com/a/76843529
 
 ## Attention
-The images must be in grayscale mode to run this code.
+The images **must be in grayscale** mode to run this code.
 
 ## Run (via terminal):
 1. Clone this repository;
