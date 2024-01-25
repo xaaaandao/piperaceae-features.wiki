@@ -2,7 +2,7 @@ Welcome to the piperaceae-features wiki!
 
 ## Recommendations
 * My recommendations are Miniconda and PyCharm Professional.
-    * To install Miniconda and PyCharm Professional, click on this link.
+    * To install Miniconda and PyCharm Professional, click on this [link](https://github.com/xaaaandao/piperaceae-features/wiki/How-to-install-Miniconda-and-PyCharm-Professional).
 
 * This tutorial works in Pop! OS 22.04
 ![ksnip_20240125-191112](https://github.com/xaaaandao/piperaceae-features/assets/15753311/8e1f99a8-2db3-4847-9350-b9a3fe01d9e5)
