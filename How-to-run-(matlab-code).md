@@ -18,10 +18,11 @@ The images **must be in grayscale mode** to run this code.
 ## To run
 1. Open ```get_features.m```
 2. Replace the variable input's value with the images' location and the variable output's value to a folder available.
-![image](https://github.com/xaaaandao/piperaceae-features/assets/15753311/de4b232a-8ba7-43d1-b210-9c3e1425535b)
+![2024-01-25_18-05](https://github.com/xaaaandao/piperaceae-features/assets/15753311/e5c24694-1423-434f-935b-38c58bd02965)
+
 
 3. After that, press the F5 or Run buttons to run the code.
-![image](https://github.com/xaaaandao/piperaceae-features/assets/15753311/d628c315-3078-4a55-917f-ba1d803533a2)
+![run-2024-01-25_18-05](https://github.com/xaaaandao/piperaceae-features/assets/15753311/e25e2a96-7b51-414e-8bd7-05aee9592791)
 
 
 ## Output
