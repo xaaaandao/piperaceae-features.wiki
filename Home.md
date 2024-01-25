@@ -19,7 +19,7 @@ Welcome to the piperaceae-features wiki!
 
 ## Output files
 
-*[```info.csv```](https://github.com/xaaaandao/piperaceae-features/wiki/info_csv)
-*[```info_levels.csv```](https://github.com/xaaaandao/piperaceae-features/wiki/info_levels_csv)        
-*[```info_samples.csv```](https://github.com/xaaaandao/piperaceae-features/wiki/info_samples_csv)        
+* [```info.csv```](https://github.com/xaaaandao/piperaceae-features/wiki/info_csv)
+* [```info_levels.csv```](https://github.com/xaaaandao/piperaceae-features/wiki/info_levels_csv)        
+* [```info_samples.csv```](https://github.com/xaaaandao/piperaceae-features/wiki/info_samples_csv)        
 
