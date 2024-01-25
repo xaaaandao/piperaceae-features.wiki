@@ -2,11 +2,13 @@
 1. Use the institutional e-mail to [download](https://www.mathworks.com/products/matlab.html) the software.
 2. After downloading, access the location (via terminal) and execute the commands below.
 ```
-$ unzip matlab_R2023b_glnxa64.zip
-$ cd matlab_R2023b_glnxa64
+$ unzip matlab_*_glnxa64.zip
+$ cd matlab_*_glnxa64
 $ sudo chmod a+x install
 $ sudo ./install
 ```
+* Replace the asterisk for the version downloaded.
+
 3. After the GUI appears, click next until the installation is complete.
 4. To run the Matlab, access the terminal and execute the command below.
 
