@@ -12,8 +12,10 @@ Welcome to the piperaceae-features wiki!
 
 ## How to run
 
-* [matlab code](https://github.com/xaaaandao/piperaceae-features/wiki/Matlab-code)
-* [python code](https://github.com/xaaaandao/piperaceae-features/wiki/Python-code)
+* [Matlab code](https://github.com/xaaaandao/piperaceae-features/wiki/Matlab-code)
+* Python code
+    * [LBP and SURF](https://github.com/xaaaandao/piperaceae-features/wiki/LBP-and-SURF)
+    * [Deep Features](https://github.com/xaaaandao/piperaceae-features/wiki/LBP-and-SURF)
 
 ## Output files
 
