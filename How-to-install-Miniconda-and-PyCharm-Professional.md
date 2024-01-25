@@ -1,10 +1,10 @@
-## To install Miniconda
+## Miniconda
 ```
 $ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 $ sh Miniconda3-latest-Linux-x86_64.sh
 ```
 
-## To install PyCharm Professional
+## PyCharm Professional
 1. Use o [ToolBox](https://www.jetbrains.com/toolbox-app/) to download PyCharm Profesisonal. 
 2. After the download, open the local file in the terminal.
 ```
