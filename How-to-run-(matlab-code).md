@@ -1,5 +1,5 @@
 ## Requirements
-1. Use the institutional e-mail to [download]() the software.
+1. Use the institutional e-mail to [download](https://www.mathworks.com/products/matlab.html) the software.
 2. After downloading, access the location (via terminal) and execute the commands below.
 ```
 $ ./matlab
@@ -18,7 +18,11 @@ The images **must be in grayscale mode** to run this code.
 ## To run
 1. Open ```get_features.m```
 2. Replace the variable input's value with the images' location and the variable output's value to a folder available.
+![image](https://github.com/xaaaandao/piperaceae-features/assets/15753311/de4b232a-8ba7-43d1-b210-9c3e1425535b)
+
 3. After that, press the F5 or Run buttons to run the code.
+![image](https://github.com/xaaaandao/piperaceae-features/assets/15753311/d628c315-3078-4a55-917f-ba1d803533a2)
+
 
 ## Output
 * This program will create **three** folder content **four** files
