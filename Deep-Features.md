@@ -21,6 +21,25 @@ $ python main.py --input
 ```   
 * The list below contains the arguments available.
 ```
+Usage: main.py [OPTIONS]
+
+Options:
+  --color [RGB|grayscale]         Color of image input.
+  --contrast FLOAT                Value that to use in adjusting the contrast.
+  -f, --folds INTEGER             Number of classes in the dataset.
+  --gpu INTEGER                   ID of GPU.
+  -h, --height INTEGER            Height of image input.  [required]
+  -i, --input PATH                Path to images.  [required]
+  -m, --model [vgg16|resnet50v2|mobilenetv2]
+                                  A model to extract the features.  [required]
+  --orientation [horizontal|vertical|horizontal+vertical]
+                                  An orientation of patches must made in an
+                                  image.  [required]
+  -o, --output PATH               Path to store the NPZ, NPY, and CSV files.
+                                  [required]
+  -p, --patches INTEGER           A number the patches must made in an image.
+  -w, --width INTEGER             Width of image input.  [required]
+  --help                          Show this message and exit.
 
 ```
 
