@@ -54,7 +54,7 @@ $ cd piperaceae-features
 ```
 
 ```
-4. To run, press SHIFT+F10
+4. To run, press SHIFT+F10.
 ```
 
 ```
@@ -62,17 +62,17 @@ $ cd piperaceae-features
 ## Output
 * This program will create a folder called lbp or surf (depending on user choice).
 * lbp
-    * lbp.txt 
-        * Each line contains 59 columns
+    * ```lbp.txt``` 
+        * Each line contains 59 columns.
         * The last column represents the class.
-    * info_lbp.csv, info_levels.csv, info_sample.csv
+    * ```info_lbp.csv```, ```info_levels.csv```, ```info_sample.csv```
 
 * surf
-    * surf.txt
-        * Each line contains 128 columns
+    * ```surf.txt```
+        * Each line contains 128 columns.
         * The last column represents the class.
-    * info_surf.csv, info_levels.csv, info_samples.csv
+    * ```info_surf.csv```, ```info_levels.csv```, ```info_samples.csv```
 
-* info_lbp.txt and info_surf.txt are files very similar.
-    * The difference is the value of each row.
-    * This link contains the mean of each row.
+* ```info_levels.csv``` and ```info_samples.csv``` are files equal between three folders.
+	* It is created for each folder to facilitate the next step (identification).
+	* This [link]() contains the mean of each row.
