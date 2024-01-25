@@ -17,10 +17,6 @@ cd jetbrains-toolbox-*
 * The institutional email can activate Pycharm Professional (and other JetBrains software).
 
 
-## To run
- * [deep features]()
- * [surf or LBP]()
-
 
 
 
