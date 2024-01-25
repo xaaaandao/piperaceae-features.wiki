@@ -18,7 +18,7 @@ $ cmake   -D CMAKE_BUILD_TYPE=RELEASE \
 $ make -j$(nproc) && sudo make install
 ```
 
-Source:
+Source: https://stackoverflow.com/a/76843529
 
 ## Attention
 The images must be in grayscale mode to run this code.
