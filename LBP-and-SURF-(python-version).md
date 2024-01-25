@@ -17,7 +17,7 @@ $ cmake   -D CMAKE_BUILD_TYPE=RELEASE \
           -D BUILD_EXAMPLES=OFF ..
 $ make -j$(nproc) && sudo make install
 ```
-
+* Replace the asterisk with the local installation of Miniconda.
 Source: https://stackoverflow.com/a/76843529
 
 ## Attention
