@@ -36,25 +36,18 @@ The images **must be in grayscale mode** to run this code.
 		* ```lbp.txt```
 			* Each line contains 59 columns
 			* The last column represents the class.
-		* ```info_lbp.csv```
-		* ```info_levels.csv```
-		* ```info_sample.csv```
+		* ```info_lbp.csv```, ```info_levels.csv```, ```info_sample.csv```
 
 2. ```surf64+matlab```
 	* ```surf128.txt```
 		* Each line contains 128 columns
 		* The last column represents the class.
-	* ```info_surf128.csv```
-	* ```info_levels.csv```
-	* ```info_samples.csv```
-
+		* ```info_lbp.csv```, ```info_levels.csv```, ```info_sample.csv```
 3. ```surf128+matlab```
 	* ```surf64.txt```
 		* Each line contains 257 columns
 		* The last column represents the class.
-	* ```info_surf64.csv```
-	* ```info_levels.csv```
-	* ```info_samples.csv```
+		* ```info_lbp.csv```, ```info_levels.csv```, ```info_sample.csv```
 
 * The main differences between surf64.txt and surf128.txt are:
 	* Number of points used to extract features;
